@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>class D store</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            
+            }
+            body {
+                background: #f5f5f5;
+            }
+            /* navbar */
+            .navbar {
+                background: #111;
+                color: white;
+                padding: 15px;
+                display: flex;
+                justify-content: space-between;
+
+            }
+            .navbar h2 {
+                color: blue;
+            
+            }
+            /* hero */
+            .hero {
+                background: linear-gradient(to right,#00ffcc,#0099ff);
+                color: white;
+                text-align:center;
+                padding: 40px 20px;
+            }
+            /* produk */
+            .container {
+                padding: 20px;
+                display: 40px 20px;
+                grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+                gap: 20px;
+            }
+            .card{
+                background: #f5f5f5;
+                padding: 15px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+                transition: 0.3s;
+
+            }
+            card:hover {
+                transform: translateY(-5px);
+
+            }
+            .card img{
+                width: 100%;
+                border-radius: 10px;
+            }
+            .card h3{
+                margin: 10px 0;
+            }
+            .btn {
+                display: block;
+                margin-top: 10px;
+                padding: 10px;
+                background:  #00cc66;
+                color:azure;
+                text-align: center;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            .btn:hover{
+                background: #00994d;
+            }
+        </style>
+    </head>
+    <body>
+        <!--navbar-->
+        <div class="navbar">
+            <h2>STORE CLASS D</h2>
+            <p>home| produk |kontak</p>
+        </div>
+        <!--produk-->
+        <div class="hero">
+            <h1> WELCOME</h1>
+            <p> <Kbd>LAPTOP BERKUALITAS&TERJANGKAU</Kbd></p>
+
+        </div>
+        <!--HERO-->
+        <div class="container">
+            <div class="card">
+                <img src="thinkpad.jpeg">
+                <h3>thinkpad  </h3>
+                <p class="price">Rp5.000.000</p>
+                <button> Beli Sekarang</button>
+            </div>
+            <div class="card">
+                <img src="ASUS.jpeg">
+                <h3>ASUS </h3>
+                <p class="price">Rp7.000.000</p>
+            </div>
+            <div class="card">
+                <img src="Officials-Hype-5-Gen12-1140x855.jpg.jpeg">
+                <h3>axio-hype-5-Gen12</h3>
+                <p class="price">Rp10.000.000</p>
+            </div>
+             <div class="card">
+                <img src="acer.webp">
+                <h3>acer</h3>
+                <p class="price">Rp8.000.000</p>
+
+        </div>
+    </body>
+ 
+</html>
